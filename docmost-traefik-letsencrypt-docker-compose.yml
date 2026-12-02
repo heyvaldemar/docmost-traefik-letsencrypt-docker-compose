@@ -9,7 +9,7 @@ x-images:
   traefik: &traefik-image ${TRAEFIK_IMAGE_TAG:-traefik:${TRAEFIK_IMAGE_VERSION:-3.7@sha256:8301d6f60957a422f98918aacf2b01482abde3e74ead3719aabdb7c64045fe28}}
   postgres: &postgres-image ${DOCMOST_POSTGRES_IMAGE_TAG:-postgres:${DOCMOST_POSTGRES_IMAGE_VERSION:-16@sha256:07abc3f43c9395b0bdbbab36bc25ddb0e8d83cd4fcafb5fb7d6abe14ff156dd8}}
   redis: &redis-image ${DOCMOST_REDIS_IMAGE_TAG:-redis:${DOCMOST_REDIS_IMAGE_VERSION:-7.4@sha256:6b645a37f49b0546582468706b32e71a8b7fbb5ba4583d0f9e27a8004716b738}}
-  docmost: &docmost-image ${DOCMOST_IMAGE_TAG:-docmost/docmost:${DOCMOST_IMAGE_VERSION:-0.98.0@sha256:c3bdc84767de0fc9431763523636ddfd783c35c25ef7d4a3c95c064628e78d7a}}
+  docmost: &docmost-image ${DOCMOST_IMAGE_TAG:-docmost/docmost:${DOCMOST_IMAGE_VERSION:-0.98.1@sha256:d247ceb49dcea3cda09c8ee90c78af7fe47ca78b078c2ab66edbfd35bb6204dd}}
 
 networks:
   docmost-network:
