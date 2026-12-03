@@ -7,7 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-_(no unreleased changes yet)_
+### Security
+
+- **`docmost/docmost:0.98.1` was rebuilt upstream**; the pin moved from `sha256:d247ceb49dce…` to `sha256:8c3a61ab7a70…`. Same version, same tag, a rebuilt base image — the usual shape of a security fix in a base layer.
 
 ## [1.10.2] - 2026-12-03
 
