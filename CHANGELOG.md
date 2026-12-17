@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+_(no unreleased changes yet)_
+
+## [1.10.6] - 2026-12-17
+
 ### Security
 
 - **`traefik:3.8` was rebuilt upstream**; the pin moved from `sha256:dfa0119fead6…` to `sha256:941d9c397e4e…`. Same version, same tag, a rebuilt base image — the usual shape of a security fix in a base layer.
@@ -451,7 +455,8 @@ v1.2.0.
   job that boots the stack and requires the UI to answer through Traefik
   after the database migrations run.
 
-[Unreleased]: https://github.com/heyvaldemar/docmost-traefik-letsencrypt-docker-compose/compare/v1.10.5...HEAD
+[Unreleased]: https://github.com/heyvaldemar/docmost-traefik-letsencrypt-docker-compose/compare/v1.10.6...HEAD
+[1.10.6]: https://github.com/heyvaldemar/docmost-traefik-letsencrypt-docker-compose/compare/v1.10.5...v1.10.6
 [1.10.5]: https://github.com/heyvaldemar/docmost-traefik-letsencrypt-docker-compose/compare/v1.10.4...v1.10.5
 [1.10.4]: https://github.com/heyvaldemar/docmost-traefik-letsencrypt-docker-compose/compare/v1.10.3...v1.10.4
 [1.10.3]: https://github.com/heyvaldemar/docmost-traefik-letsencrypt-docker-compose/compare/v1.10.2...v1.10.3
